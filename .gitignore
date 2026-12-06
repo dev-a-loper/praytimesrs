@@ -6,3 +6,7 @@
 # already existing elements were commented out
 
 #/target
+
+# nix build links
+/result
+/result-*

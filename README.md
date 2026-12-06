@@ -293,6 +293,17 @@ Options:
   -V, --version          Print version
 ```
 
+### Nix
+
+This fork is a flake. `praytimes-kit` builds from this repository's `Cargo.lock`
+with nixpkgs' Rust toolchain (nixpkgs is the only input):
+
+```sh
+nix run github:dev-a-loper/praytimesrs -- calculate --config path/to/config.json
+nix build github:dev-a-loper/praytimesrs # packages.default = praytimes-kit
+nix develop # cargo, rustfmt, clippy, rust-analyzer
+```
+
 ### Integration
 
 PrayTimesKit provides building blocks that can be easily integrated into other
